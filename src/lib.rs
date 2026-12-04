@@ -2,8 +2,8 @@
 //! alphabets, configurable sizes, a deterministic xorshift PRNG for
 //! reproducible IDs. Zero dependencies.
 //!
-//! ```rust,ignore
-//! use nanoid_guru::{nanoid, prng::Xorshift};
+//! ```rust
+//! use nanoid_guru::{nanoid, nanoid_with, Xorshift};
 //!
 //! let id = nanoid(); // 21 символов URL-алфавита
 //! assert_eq!(id.len(), 21);

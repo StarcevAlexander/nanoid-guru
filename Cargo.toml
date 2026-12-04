@@ -1,6 +1,6 @@
 [package]
 name = "nanoid-guru"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "NanoID-style compact ID generation for Rust - URL-safe and custom alphabets, configurable sizes, a deterministic xorshift PRNG for reproducible IDs and a random-backed default. Zero dependencies."
 license = "MIT OR Apache-2.0"
